@@ -1,11 +1,11 @@
 # Customer-Behaviour-Analysis
 Data Analytics Project on customer behaviour using SQL, Python, PowerBI
-# Data Analytics Project
+## Data Analytics Project
 
-# Overview
+## Overview
 This project demonstrates an end-to-end data analytics workflow, transforming raw data into meaningful insights through data cleaning, exploratory data analysis, SQL querying, and interactive visualization.
 
-# Dataset
+## Dataset
 The project uses a customer dataset to explore patterns, identify trends, and generate actionable insights.
 
 # Tools & Technologies
